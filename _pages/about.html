@@ -16,10 +16,15 @@ redirect_from:
 
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
+  {% for post in site.publications reversed %}
+    {% if post.pinned %}
+      {% include archive-single.html %}
+    {% endif %}
+  {% endfor %}
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
+      {% if post.category != category[0] or post.pinned %}
         {% continue %}
       {% endif %}
       {% unless title_shown %}

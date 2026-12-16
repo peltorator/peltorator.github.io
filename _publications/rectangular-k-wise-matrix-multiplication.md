@@ -1,5 +1,5 @@
 ---
-title: "Rectangular $$k$$-Wise Matrix Multiplication, Triangle Listing, and Unified Fine-Grained Refutations"
+title: "Rectangular k-Wise Matrix Multiplication, Triangle Listing, and Unified Fine-Grained Refutations"
 authors: "Karl Bringmann and Egor Gorbachev"
 collection: publications
 category: conferences

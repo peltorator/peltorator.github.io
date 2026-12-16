@@ -58,6 +58,12 @@
     <p id="tight">
         {% assign first = true %}
 
+        {% if post.pdfurl %}
+          {% unless first %} | {% endunless %}
+          <a href="{{ post.pdfurl }}">PDF</a>
+          {% assign first = false %}
+        {% endif %}
+      
         {% if post.arxivurl%}
           {% unless first %} | {% endunless %}
           <a href="https://arxiv.org/pdf/{{ post.arxivurl }}">arXiv pdf</a> | <a href="https://arxiv.org/abs/{{ post.arxivurl }}">arXiv abs</a>
